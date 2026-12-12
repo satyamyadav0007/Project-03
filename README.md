@@ -1,4 +1,4 @@
-# CNN Image Classification with CIFAR-10
+#my  Image Classification
 
 A complete TensorFlow/Keras image-classification assignment project. It trains a CNN from scratch on the public CIFAR-10 dataset.
 
